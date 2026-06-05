@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+
+# Unreal Engine 编译产物
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# 其他通用忽略文件
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.user
+*.Win32
+*.x64
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.userprefs
